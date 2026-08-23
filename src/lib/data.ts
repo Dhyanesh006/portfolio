@@ -38,7 +38,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     name: "ProtonMail",
     url: "mailto:dhyanesh.v@protonmail.com",
-    icon: "mail",
+    icon: "at-sign",
   },
 ];
 

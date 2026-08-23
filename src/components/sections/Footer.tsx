@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Heart } from "lucide-react";
+import { Mail, Heart, AtSign } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/lib/brand-icons";
 import { SOCIAL_LINKS } from "@/lib/data";
 
@@ -8,6 +8,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
   github: GithubIcon,
   linkedin: LinkedinIcon,
   mail: Mail,
+  "at-sign": AtSign,
 };
 
 export default function Footer() {

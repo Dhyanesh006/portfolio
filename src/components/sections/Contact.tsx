@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, Send, AtSign } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/lib/brand-icons";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { SOCIAL_LINKS } from "@/lib/data";
@@ -43,7 +43,7 @@ export default function Contact() {
               </div>
               <div className="flex items-center gap-3 text-[#A3A3A3]">
                 <div className="w-10 h-10 rounded-lg bg-[#FFFFFF]/10 flex items-center justify-center">
-                  <Mail size={18} className="text-[#FFFFFF]" />
+                  <AtSign size={18} className="text-[#FFFFFF]" />
                 </div>
                 <span className="text-sm">dhyanesh.v@protonmail.com</span>
               </div>
