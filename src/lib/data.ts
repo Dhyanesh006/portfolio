@@ -32,7 +32,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   {
     name: "Email",
-    url: "mailto:dhyanesh006@gmail.com",
+    url: "mailto:dhyanesh.vishnu@gmail.com",
     icon: "mail",
   },
 ];

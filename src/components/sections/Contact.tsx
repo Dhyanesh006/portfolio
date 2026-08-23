@@ -39,7 +39,7 @@ export default function Contact() {
                 <div className="w-10 h-10 rounded-lg bg-[#FFFFFF]/10 flex items-center justify-center">
                   <Mail size={18} className="text-[#FFFFFF]" />
                 </div>
-                <span className="text-sm">dhyanesh006@gmail.com</span>
+                <span className="text-sm">dhyanesh.vishnu@gmail.com</span>
               </div>
               <div className="flex items-center gap-3 text-[#A3A3A3]">
                 <div className="w-10 h-10 rounded-lg bg-[#FFFFFF]/10 flex items-center justify-center">
@@ -77,7 +77,7 @@ export default function Contact() {
             className="flex items-center justify-center"
           >
             <motion.a
-              href="mailto:dhyanesh006@gmail.com?subject=Portfolio%20Inquiry"
+              href="mailto:dhyanesh.vishnu@gmail.com?subject=Portfolio%20Inquiry"
               whileHover={{ scale: 1.03, y: -2 }}
               whileTap={{ scale: 0.97 }}
               className="inline-flex items-center gap-3 px-8 py-4 rounded-xl font-semibold text-sm text-black transition-all min-h-[44px]"
