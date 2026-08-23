@@ -35,6 +35,11 @@ export const SOCIAL_LINKS: SocialLink[] = [
     url: "mailto:dhyanesh.vishnu@gmail.com",
     icon: "mail",
   },
+  {
+    name: "ProtonMail",
+    url: "mailto:dhyanesh.v@protonmail.com",
+    icon: "mail",
+  },
 ];
 
 export const TYPING_TEXTS = [

@@ -10,6 +10,7 @@ const SOCIALS = [
   { name: "GitHub", url: "https://github.com/Dhyanesh006", icon: GithubIcon },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/dhyanesh-v-741738274", icon: LinkedinIcon },
   { name: "Mail", url: "mailto:dhyanesh.vishnu@gmail.com", icon: null, label: "Mail" },
+  { name: "ProtonMail", url: "mailto:dhyanesh.v@protonmail.com", icon: null, label: "ProtonMail" },
 ];
 
 function seededRandom(seed: number) {
